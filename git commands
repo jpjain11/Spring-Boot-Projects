@@ -1,0 +1,8 @@
+git int
+git add .
+git commmit -m "first commit"
+git branch -M main
+git remote add origin repourlink
+git branch dev
+git checkout dev
+git push -set-upstream origin dev
